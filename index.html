@@ -123,8 +123,8 @@ const Placements = [
   { Level: "BlackBlizzard",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Timings", "First-Half Heavy"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "27.14" }
 ];
 const T = {
-  en:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Attempts:"Attempts",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",enj:"Progress",info:"Level Information",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}},
- fr:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Attempts:"Attempts",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",enj:"Progress",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}}
+  en:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Attempt:"Attempt",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",enj:"Progress",info:"Level Information",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}},
+ fr:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Attempt:"Attempt",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",enj:"Progress",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}}
 };
 let lang="en",levels=[],openKey=null,qv="";const selTags=new Set();
 try{lang=localStorage.getItem("lang")||"en"}catch(e){}
@@ -202,7 +202,7 @@ function card(l){
       ${row(t.GDDL,esc(l.GDDL))}
       ${row(t.Placement,esc(l.Placement))}
       ${row(t.NLW,esc(l.NLW))}
-      ${row(t.Attempts,fmtLength(l.Attempts))}
+      ${row(t.Attempt,fmtLength(l.Attempt))}
       ${row(t.WorstFails,esc(l.WorstFails))}
       ${row(t.Beaton,l.Beaton?esc(diffLabel(l.Beaton)):"")}
       ${row(t.Peak,l.Peak?fmtDate(l.Peak):"")}
