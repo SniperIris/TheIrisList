@@ -1,11 +1,12 @@
 {
   "Black Blizzard": {
-    "GDDL Rating": 27.14,
+    "GDDL": 27.14,
+    "DisplayName": "Black Blizzard",
     "Placement": "#586",
-    "NLW Rating": "Extreme",
+    "NLW": "Extreme",
     "Attempts": "9,778",
     "Enjoyment": "9/10",
-    "Worst Fails": "97, 79, 77",
+    "WorstFails": "97, 79, 77",
     "Beat on": "7/30/2024",
     "Peak": "#1 👑",
   }
