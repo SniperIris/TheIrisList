@@ -122,8 +122,8 @@ const Placements = [
   { Level: "BlackBlizzard",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Timings", "First-Half Heavy"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "27.14" }
 ];
 const T = {
-  en:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Att:"Att",Enjoyment:"Enjoyment",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",att:"Progress",info:"Level Information",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}},
- fr:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Att:"Att",Enjoyment:"Enjoyment",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",att:"Progress",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}}
+  en:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Attempts:"Attempts",Enjoyment:"Enjoyment",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",att:"Progress",info:"Level Information",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}},
+ fr:{by:"by",GDDL:"GDDL",Placement:"Placement",NLW:"NLW",Attempts:"Attempts",Enjoyment:"Enjoyment",WorstFails:"WorstFails",Beaton:"Beaton",Peak:"Peak",att:"Progress",show:"Show details",less:"Show less",legacy:"Legacy View",none:"No video",search:"Search levels…",tags:"Tags",tagSearch:"Search tags…",clear:"Clear",nomatch:"No levels match your search.",notags:"No tags yet",d:{extreme:"Extreme",insane:"Insane",hard:"Hard",medium:"Medium",easy:"Easy"}}
 };
 let lang="en",levels=[],openKey=null,qv="";const selTags=new Set();
 try{lang=localStorage.getItem("lang")||"en"}catch(e){}
@@ -175,7 +175,7 @@ function card(l){
   const th=vid?`https://i.ytimg.com/vi/${vid}/mqdefault.jpg`:"";
   const n=c.badgeType||"";
   const badge=c.BadgedLevel&&n?`<img class="badge" alt="" data-n="${esc(n)}" data-i="0" src="BadgeArt/${encodeURIComponent(n)}${hasExt(n)?"":".png"}" onerror="badgeFail(this)">`:"";
-  const raw=c.Stat??l.Attempts??"100%",sl=c.StatLabel??t.att;
+  const raw=c.Stat??l.Att??"100%",sl=c.StatLabel??t.att;
   const att=raw===""?"":isNaN(+raw)?esc(raw):Number(raw).toLocaleString(lang==="fr"?"fr-FR":"en-US");
   const row=(a,b)=>b===undefined||b===null||b===""?"":`<div class="row"><span>${a}</span><span>${b}</span></div>`;
   return `<article class="entry" data-key="${esc(l.key)}">${badge}<div class="card">
@@ -201,7 +201,7 @@ function card(l){
       ${row(t.GDDL,esc(l.GDDL))}
       ${row(t.Placement,esc(l.Placement))}
       ${row(t.NLW,esc(l.NLW))}
-      ${row(t.Att,fmtLength(l.Att))}
+      ${row(t.Attempts,fmtLength(l.Attempts))}
       ${row(t.WorstFails,esc(l.WorstFails))}
       ${row(t.Beaton,l.Beaton?esc(diffLabel(l.Beaton)):"")}
       ${row(t.Peak,l.Peak?fmtDate(l.Peak):"")}
