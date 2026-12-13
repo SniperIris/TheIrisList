@@ -198,12 +198,12 @@ function card(l){
   <div class="details"><div class="dwrap"><div class="dgrid">
     <div class="video" data-vid="${vid||""}">${vid?"":t.none}</div>
     <div class="info"><h3>${t.info}</h3>
-      ${l.("GDDL Rating")?`<p class="desc">“${esc(l.GDDL)}”</p>`:""}
-      ${row(t.("Placement"),esc(l.Placement))}
-      ${row(t.("NLW Rating"),esc(l.NLW))}
+      ${l.GDDL?`<p class="desc">“${esc(l.GDDL)}”</p>`:""}
+      ${row(t.Placement,esc(l.Placement))}
+      ${row(t.NLW,esc(l.NLW))}
       ${row(t.Attempts,fmtLength(l.Attempts))}
-      ${row(t.("Worst Fails"),esc(l.WorstFails))}
-      ${row(t.("Beat on"),l.Beaton?esc(diffLabel(l.Beaton)):"")}
+      ${row(t.WorstFails,esc(l.WorstFails))}
+      ${row(t.Beaton,l.Beaton?esc(diffLabel(l.Beaton)):"")}
       ${row(t.Peak,l.Peak?fmtDate(l.Peak):"")}
     </div>
   </div></div></div>
