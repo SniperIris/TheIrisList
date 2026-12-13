@@ -198,15 +198,6 @@ function card(l){
   <div class="details"><div class="dwrap"><div class="dgrid">
     <div class="video" data-vid="${vid||""}">${vid?"":t.none}</div>
     <div class="info"><h3>${t.info}</h3>
-     "Black Blizzard": {
-    "GDDL Rating": 27.14,
-    "Placement": "#586",
-    "NLW Rating": "Extreme",
-    "Attempts": "9,778",
-    "Enjoyment": "9/10",
-    "Worst Fails": "97, 79, 77",
-    "Beat on": "7/30/2024",
-    "Peak": "#1 👑"
       ${l.("GDDL Rating")?`<p class="desc">“${esc(l.GDDL)}”</p>`:""}
       ${row(t.("Placement"),esc(l.Placement))}
       ${row(t.("NLW Rating"),esc(l.NLW))}
