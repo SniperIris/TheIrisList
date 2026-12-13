@@ -215,6 +215,8 @@ function syncOpen(){
     const on=e.dataset.key===openKey,v=e.querySelector(".video");
     e.classList.toggle("open",on);e.querySelector(".head").setAttribute("aria-expanded",on);
     if(on&&v.dataset.vid&&!v.firstChild)v.innerHTML=`<iframe src="https://www.youtube.com/embed/${v.dataset.vid}" allowfullscreen title="Video"></iframe>`;
+    if(on&&v.dataset.vid&&!v.firstChild)v.innerHTML=`<iframe src="https://www.youtube.com/embed/${v.dataset.vid}" allowfullscreen title="Video2"></iframe>`;
+    if(on&&v.dataset.vid&&!v.firstChild)v.innerHTML=`<iframe src="https://www.youtube.com/embed/${v.dataset.vid}" allowfullscreen title="Video3"></iframe>`;
     if(!on&&v.dataset.vid)v.textContent="";
   });
 }
