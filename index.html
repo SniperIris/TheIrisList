@@ -141,7 +141,6 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const ytId=u=>{const m=String(u||"").match(/(?:youtu\.be\/|youtube\.com\/(?:watch\/|watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/);return m?m[1]:null};
 const fmtLength=s=>{s=Number(s)||0;return Math.floor(s/60)+"m"+String(s%60).padStart(2,"0")+"s"};
 function fmtDate(v){const s=String(v??"").padStart(8,"0");if(!/^\d{8}$/.test(s))return esc(v);return new Date(+s.slice(4),+s.slice(2,4)-1,+s.slice(0,2)).toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{day:"numeric",month:"long",year:"numeric"})}
-function diffLabel(d){const k=String(d||"").toLowerCase().replace(/\s*demon$/,"").trim(),n=T[lang].d[k]||d;return lang==="fr"?`Demon ${n}`:`${n} Demon`}
 
 function lenientParse(text){
   text=text.replace(/^\uFEFF/,"");let out="",inStr=false;
