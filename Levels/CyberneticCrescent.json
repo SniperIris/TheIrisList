@@ -1,9 +1,9 @@
 {
   "Cybernetic Crescent": {
-   "GDDL": "Tier <span style='color: #ff4444;'>30.34</span>",
+   "GDDL": "Tier <span style='color: #cf0635;'>30.34</span>",
     "DisplayName": "Cybernetic Crescent",
     "Placement": "#379",
-    "NLW": "Terrifying",
+    "NLW": "<span style='color: #F19EEA;'>Terrifying</span>",
     "Attempts": "<b>18,106</b>",
     "Enjoyment": "10/10",
     "WorstFails": "70, 68",
