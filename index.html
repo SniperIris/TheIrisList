@@ -177,7 +177,7 @@ function card(l){
   const n=c.badgeType||"";
   const badge=c.BadgedLevel&&n?`<img class="badge" alt="" data-n="${esc(n)}" data-i="0" src="BadgeArt/${encodeURIComponent(n)}${hasExt(n)?"":".png"}" onerror="badgeFail(this)">`:"";
   const raw=c.Stat??l.enj??"100%",sl=c.StatLabel??t.enj;
-  const enj=raw===""?"":isNaN(+raw)?esc(raw):Number(raw).toLocaleString(lang==="fr"?"fr-FR":"en-US");
+  const enj=raw===""?"":isNaN(+raw)?raw:Number(raw).toLocaleString(lang==="fr"?"fr-FR":"en-US");
   const row=(a,b)=>b===undefined||b===null||b===""?"":`<div class="row"><span>${a}</span><span>${b}</span></div>`;
   return `<article class="entry" data-key="${esc(l.key)}">${badge}<div class="card">
   <div class="head" role="button" tabindex="0" aria-expanded="false">
