@@ -1,15 +1,15 @@
 {
   "Cybernetic Crescent": {
-    "GDDL": "Tier 30.34",
+   "GDDL": "Tier <span style='color: #ff4444;'>30.34</span>"
     "DisplayName": "Cybernetic Crescent",
     "Placement": "#379",
     "NLW": "Terrifying",
-    "Attempts": "18,106",
+    "Attempts": "<b>18,106</b>",
     "Enjoyment": "10/10",
     "WorstFails": "70, 68",
     "CreatorName": "ViPriN, Serponge, Samifying, Vlacc, G4lvatron, Th3Dev0n, Codex, Nasgubb, Rustam, Terron...",
     "Video": "https://www.youtube.com/watch?v=Q6PTnqmXack",
     "Beaton": "1/02/2026",
-    "Peak": "#1 👑",
+    "Peak": "#1 👑"
   }
 }
