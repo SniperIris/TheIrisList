@@ -199,6 +199,7 @@ function card(l){
   <div class="details"><div class="dwrap"><div class="dgrid">
     <div class="video" data-vid="${vid||""}">${vid?"":t.none}</div>
     <div class="info"><h3>${t.info}</h3>
+  ${row(t.Creator, l.Creator || "")}
   ${row(t.GDDL, l.GDDL || "")}
   ${row(t.Placement, l.Placement || "")}
   ${row(t.NLW, l.NLW || "")}
