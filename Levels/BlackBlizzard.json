@@ -3,7 +3,7 @@
     "GDDL": "Tier 27.14",
     "DisplayName": "Black Blizzard",
     "Placement": "#586",
-    "NLW": "Extreme",
+    "NLW": "<span style='color: #ff00ff;'>Extreme</span>",
     "Attempts": "9,778",
     "Enjoyment": "9/10",
     "WorstFails": "95, 79, 77",
