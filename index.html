@@ -119,7 +119,7 @@ main{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:72px 18p
    Stat        = the big text on the right side of the box
    StatLabel   = (optional) small text under the Stat. Leave it out for "attempts", or use "" for no label */
 const Placements = [
-  { Level: "CyberneticCrescent",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Ship", "Fluke"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "<span style='color: #cf0635;'>30.34</span>" },
+  { Level: "CyberneticCrescent",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Ship", "Fluke"], BadgedLevel: true,  badgeType: "GreatLevel", BadgeTooltip: "Best level I could have played as a hardest", Stat: "<span style='color: #cf0635;'>30.34</span>" },
   { Level: "BlackBlizzard",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Timings", "First-Half Heavy"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "27.14" }
 ];
 const T = {
@@ -175,7 +175,7 @@ function card(l){
   const t=T[lang],c=l.cfg,vid=ytId(l.Video),k=encodeURIComponent(l.key);
   const th=vid?`https://i.ytimg.com/vi/${vid}/mqdefault.jpg`:"";
   const n=c.badgeType||"";
-  const badge=c.BadgedLevel&&n?`<img class="badge" alt="" data-n="${esc(n)}" data-i="0" src="BadgeArt/${encodeURIComponent(n)}${hasExt(n)?"":".png"}" onerror="badgeFail(this)">`:"";
+  const badge=c.BadgedLevel&&n?`<img class="badge" alt="" title="${esc(c.BadgeTooltip||"")}" data-n="${esc(n)}" data-i="0" src="BadgeArt/${encodeURIComponent(n)}${hasExt(n)?"":".png"}" onerror="badgeFail(this)">`:"";
   const raw=c.Stat??l.enj??"100%",sl=c.StatLabel??t.enj;
   const enj=raw===""?"":isNaN(+raw)?raw:Number(raw).toLocaleString(lang==="fr"?"fr-FR":"en-US");
   const row=(a,b)=>b===undefined||b===null||b===""?"":`<div class="row"><span>${a}</span><span>${b}</span></div>`;
