@@ -50,7 +50,7 @@ main{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:72px 18p
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .info{align-self:start;background:rgba(127,127,127,.08);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .info h3{margin:0 0 8px;padding-bottom:8px;font-size:.95rem;color:var(--head);border-bottom:1px solid var(--line)}
-.desc{margin:8px 0;font-size:.85rem;font-style:italic;color:var(--muted)}
+.d{margin:8px 0;font-size:.85rem;font-style:italic;color:var(--muted)}
 .row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:.85rem}
 .row span:first-child{color:var(--muted);font-weight:600}
 .row span:last-child{color:var(--head);text-align:right;overflow-wrap:anywhere}
@@ -119,7 +119,7 @@ main{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:72px 18p
    Stat        = the big text on the right side of the box
    StatLabel   = (optional) small text under the Stat. Leave it out for "attempts", or use "" for no label */
 const Placements = [
-  { Level: "CyberneticCrescent",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Ship", "Fluke"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "30.34" },
+  { Level: "CyberneticCrent",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Ship", "Fluke"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "30.34" },
   { Level: "BlackBlizzard",     Tags: ["Favorites", "New Hardest", "Monthly Extreme Series", "Highlights Video", "Timings", "First-Half Heavy"], BadgedLevel: true,  badgeType: "GreatLevel", Stat: "27.14" }
 ];
 const T = {
@@ -199,14 +199,14 @@ function card(l){
   <div class="details"><div class="dwrap"><div class="dgrid">
     <div class="video" data-vid="${vid||""}">${vid?"":t.none}</div>
     <div class="info"><h3>${t.info}</h3>
-      ${row(t.GDDL,esc(l.GDDL))}
-      ${row(t.Placement,esc(l.Placement))}
-      ${row(t.NLW,esc(l.NLW))}
-      ${row(t.Attempts,esc(l.Attempts))}
-      ${row(t.WorstFails,esc(l.WorstFails))}
-      ${row(t.Beaton,l.Beaton?esc(diffLabel(l.Beaton)):"")}
-      ${row(t.Peak,l.Peak?fmtDate(l.Peak):"")}
-    </div>
+  ${row(t.GDDL, l.GDDL || "")}
+  ${row(t.Placement, l.Placement || "")}
+  ${row(t.NLW, l.NLW || "")}
+  ${row(t.Attempts, l.Attempts || "")}
+  ${row(t.WorstFails, l.WorstFails || "")}
+  ${row(t.Beaton, l.Beaton ? diffLabel(l.Beaton) : "")}
+  ${row(t.Peak, l.Peak ? fmtDate(l.Peak) : "")}
+</div>
   </div></div></div>
 </div></article>`;
 }
